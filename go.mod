@@ -2,7 +2,12 @@ module github.com/camilocorreaUdeA/go-docker-containers
 
 go 1.25.2
 
-require github.com/labstack/echo/v4 v4.13.4
+require (
+	github.com/cenkalti/backoff/v4 v4.3.0
+	github.com/cockroachdb/cockroach-go/v2 v2.4.2
+	github.com/labstack/echo/v4 v4.13.4
+	github.com/lib/pq v1.10.9
+)
 
 require (
 	github.com/labstack/gommon v0.4.2 // indirect
